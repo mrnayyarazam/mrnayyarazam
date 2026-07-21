@@ -4,11 +4,11 @@
 ---
 
 ## 👤 About Me
-- 🎓 **Current Study:** Third-year Computer Science Engineering student with a CGPA of 7.13
+- 🎓 **Current Study:** Third-year Computer Science Engineering student with a CGPA of 7.3
 - 💻 **Core Focus:** Artificial Intelligence (AI) & Machine Learning (ML)
 - 🌱 **Currently Learning:** Deepening skills in Node.js, MongoDB, and exploring modern backend architecture
 - ⚡ **Tech Interests:** React, Tailwind CSS, Python, and building 3D web experiences
-- 🚀 **Projects:** Building intelligent recommendation engines like Smart Search AI & Gol Force
+- 🚀 **Projects:** Building intelligent recommendation engines like Smart Search AI & Goal Force
 - 💼 **Experience:** Actively seeking internship opportunities to apply my skills in real-world development environments
 
 ## 🌐 Connect With Me
