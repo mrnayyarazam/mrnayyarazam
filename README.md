@@ -18,7 +18,7 @@
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" width="50" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://instagram.com/your_username_here">
+  <a href="https://instagram.com/mrnayyarazam">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" width="50" />
   </a>
   &nbsp;&nbsp;&nbsp;
